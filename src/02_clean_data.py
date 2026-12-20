@@ -2,6 +2,7 @@ import pandas as pd
 from pathlib import Path
 
 
+
 # ============================================================
 # 1. PATHS
 # ============================================================
@@ -106,6 +107,7 @@ df = df.sort_values("InvoiceDate")
 df.to_csv(OUTPUT_FILE, index=False)
 
 print("\nCleaning completed.")
+
 
 print(f"Final rows: {len(df):,}")
 print(f"Final columns: {len(df.columns)}")
