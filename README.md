@@ -328,4 +328,5 @@ The analysis produces several business insights, including:
 
 ## License
 
-This project was developed for academic and educational purposes.
+This project was developed as part of an academic initiative for academic and educational purposes.
+The source code and associated materials are intended for learning, experimentation, and academic reference. Any use, modification, or redistribution of this project should appropriately acknowledge the original contributors.
